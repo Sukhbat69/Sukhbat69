@@ -1,4 +1,4 @@
-## Hi lalraa 👋
+## Hi bi suki baina  👋
 
 <!--
 **Sukhbat69/Sukhbat69** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
