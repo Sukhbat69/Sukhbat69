@@ -1,55 +1,80 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=800&color=00FF41&center=true&vCenter=true&width=600&lines=Wake+up%2C+Neo...;The+Matrix+has+you...;Follow+the+white+rabbit.;PROJECT_NAME" alt="typing" />
-</h1>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=800&color=00FF41&width=600&lines=Wake+up%2C+reader...;The+library+has+you...;Follow+the+white+rabbit.;KNIGA" alt="typing" />
 
-<p align="center">
-  <img src="https://img.shields.io/badge/status-online-00FF41?style=for-the-badge&labelColor=000000" />
-  <img src="https://img.shields.io/badge/code-01001000-00FF41?style=for-the-badge&labelColor=000000" />
-  <img src="https://img.shields.io/badge/license-MIT-00FF41?style=for-the-badge&labelColor=000000" />
-</p>
+<img src="https://img.shields.io/badge/status-online-00FF41?style=for-the-badge&labelColor=000000" /> <img src="https://img.shields.io/badge/React-18-00FF41?style=for-the-badge&labelColor=000000" /> <img src="https://img.shields.io/badge/TypeScript-00FF41?style=for-the-badge&labelColor=000000" /> <img src="https://img.shields.io/badge/Node-23.6%2B-00FF41?style=for-the-badge&labelColor=000000" />
 
 ```diff
-+ 1 0 1 1 0 0 1 0 1 1 0 1 0 0 1 1 0 1 0 1 1 0 0 1 0 1 1 0 1 0
-+ 0 1 0 0 1 1 0 1 0 0 1 0 1 1 0 0 1 0 1 0 0 1 1 0 1 0 0 1 0 1
-+ 1 1 0 1 0 1 0 0 1 1 0 1 1 0 1 0 0 1 0 1 1 0 1 1 0 0 1 0 1 0
++        _.---._  _.---._
++     .'  1 0 1 '.'  0 1 0  '.
++    /  0 1 1 0 1 \/ 1 0 0 1 0 \
++   |  1 0 0 1 0  ||  0 1 1 0 1  |
++   |  0 1 1 0 1  ||  1 0 0 1 0  |
++   |  1 1 0 1 0  ||  0 1 0 1 1  |
++    \  0 1 0 0 1 /\ 1 1 0 1 0 /
++     '.__________/\__________.'
++            KNIGA  //  READ THE MATRIX
 ```
 
-## [ 0x01 ] WHAT IS THIS?
+A social network for books. Log what you read, rate it, review it, keep a diary.
+Think Letterboxd, but for books. Book data comes from Open Library.
+
+## [ 0x01 ] FEATURES
+
 ```diff
-+ > One or two lines about what your project does.
++ log books you have read
++ rate and review
++ reading diary
++ book data from Open Library
 ```
 
 ## [ 0x02 ] STACK
-```diff
-+ React · TypeScript · Node.js · SQLite
-```
 
-## [ 0x03 ] JACK IN
+| Layer    | Tech                          |
+| -------- | ----------------------------- |
+| Frontend | React 18, TypeScript, Vite    |
+| Backend  | Express, node:sqlite          |
+| Data     | Open Library                  |
+| Runtime  | Node 23.6 or newer            |
+
+## [ 0x03 ] JACK IN (quick setup)
+
 ```bash
-git clone https://github.com/USERNAME/REPO.git
-cd REPO
+git clone https://github.com/USERNAME/kniga.git
+cd kniga
 npm install
 npm run dev
 ```
 
-## [ 0x04 ] STRUCTURE
-```diff
-+ ├── src/
-+ ├── server/
-+ └── README.md
+Check that everything is healthy:
+
+```bash
+npm test
+npm run typecheck
 ```
 
-## [ 0x05 ] JOIN THE RESISTANCE
-```diff
-+ fork -> branch -> commit -> pull request
-```
-
-## [ 0x06 ] LICENSE
-```diff
-+ MIT © YOUR_NAME
-```
+## [ 0x04 ] ROADMAP
 
 ```diff
-+ 0 1 1 0 1 0 0 1 1 0 1 0 1 1 0 0 1 0 1 1 0 1 0 0 1 0 1 1 0 1
-+ 1 0 0 1 0 1 1 0 0 1 0 1 0 0 1 1 0 1 0 0 1 0 1 1 0 0 1 0 1 0
++ [ ] password reset (/forgot, /reset, one-hour one-time token)
++ [ ] Google OAuth sign-in
++ [ ] settings page (password, email, username, delete account)
++ [ ] GitHub Actions: npm test and npm run typecheck on every PR
+```
+
+## [ 0x05 ] DESIGN AND SPEC
+
+Figma: "KNIGA - App Design"
+Spec: "KNIGA - UML загварчлал" and "KNIGA - ERD"
+
+## [ 0x06 ] TEAM
+
+```diff
++ Sh. Temuujin
++ T. Tsegts
++ S. Sukhbat
+```
+
+## [ 0x07 ] LICENSE
+
+```diff
++ MIT
 ```
