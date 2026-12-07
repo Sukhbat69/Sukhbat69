@@ -1,4 +1,4 @@
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=800&color=00FF41&width=600&lines=Wake+up%2C+reader...;The+library+has+you...;Follow+the+white+rabbit.;KNIGA" alt="typing" />
+<img src="./sukhbat-matrix.svg" alt="Sukhbat" />
 
 <img src="https://img.shields.io/badge/status-online-00FF41?style=for-the-badge&labelColor=000000" /> <img src="https://img.shields.io/badge/React-18-00FF41?style=for-the-badge&labelColor=000000" /> <img src="https://img.shields.io/badge/TypeScript-00FF41?style=for-the-badge&labelColor=000000" /> <img src="https://img.shields.io/badge/Node-23.6%2B-00FF41?style=for-the-badge&labelColor=000000" />
 
